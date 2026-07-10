@@ -216,3 +216,57 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Data files (MANDATORY per project guidelines) ----
+data/
+*.csv
+*.xlsx
+*.xls
+*.sqlite
+*.sqlite3
+*.db
+
+# ---- Secrets / credentials ----
+.env
+*.env
+config.ini
+secrets.yaml
+*api_key*
+*.pem
+*.key
+
+# ---- Jupyter Notebook checkpoints ----
+.ipynb_checkpoints/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Virtual environments ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- OS/system files ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE/editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+
+# ---- Logs / temp ----
+*.log
+*.tmp
